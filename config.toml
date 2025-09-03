@@ -1,0 +1,14 @@
+# CodeSea Configuration File
+
+[database]
+url = "sqlite:./data/codesea.db"
+max_connections = 10
+
+[search]
+index_path = "./data/search_index"
+max_results = 100
+
+[server]
+host = "127.0.0.1"
+port = 8080
+cors_origins = ["http://localhost:3000", "http://localhost:8080"]
